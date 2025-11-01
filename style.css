@@ -1,0 +1,84 @@
+body  {
+font-family: arial, sans-serif;
+margin: 20px;
+background-color: #fff;
+}
+
+
+h1{
+text-align: center;
+color: darkblue;
+background-color: #ffffcc;
+border: 2px solid red;
+padding: 5px;
+}
+
+.section{
+    margin-bottom: 20px;
+}
+
+
+button.hover {
+background-color: #0077cc;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+
+th, td {
+border: 1px solid black;
+padding: 8px;
+text-align: center;
+}
+
+th {
+    background-color: yellow;
+}
+.arslon {
+    background-color: #ff6666;
+}
+
+.fil {
+    background-color: #ffcc66;
+}
+
+table{
+ 
+    border: 3px solid black;
+    height: 40px;
+    text-align: center;
+}
+
+.J{
+background-color: red;
+}
+.H{
+    background-color: yellow;
+}
+
+.I{
+    background-color: green;
+}
+
+
+.B{
+  
+    height: 500SPX;
+    text-align: center;
+}
+
+.D{
+text-align: center;
+background-color: yellow;
+color: green;
+}
+
+.sh{
+text-align: center;
+background-color: yellow;
+color: green;
+}
